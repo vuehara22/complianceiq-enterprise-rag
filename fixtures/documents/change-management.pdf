@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [4 0 R 6 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 454 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+55 750 Td
+(Change Management Policy) Tj
+T*
+() Tj
+T*
+(# Purpose and scope) Tj
+T*
+(This policy applies to Engineering operations at Aster Vale Cloud, a fictional B2B SaaS) Tj
+T*
+(company.) Tj
+T*
+() Tj
+T*
+(# Production change approval) Tj
+T*
+(Production changes with at least 15 minutes of expected customer downtime enter the) Tj
+T*
+(executive approval tier. Changes below that threshold follow standard peer approval.) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 222 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+55 750 Td
+(Change Management Policy) Tj
+T*
+() Tj
+T*
+(# Release evidence) Tj
+T*
+(Retain the change ticket, peer approval, rollback plan, and deployment outcome for each) Tj
+T*
+(release.) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000000822 00000 n 
+0000000948 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1221
+%%EOF

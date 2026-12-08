@@ -1,0 +1,13 @@
+# Access Management Policy
+
+## Purpose and scope
+
+This policy applies to Security operations at Aster Vale Cloud, a fictional B2B SaaS company.
+
+## Privileged access approval
+
+The Identity Operations lead approves privileged access requests. The approved ticket identifies the resource and the requestor.
+
+## Historical review cadence
+
+Identity Operations reviews privileged production access every 180 days.

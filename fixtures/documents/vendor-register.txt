@@ -1,0 +1,13 @@
+# Production Vendor Register
+
+## Purpose and scope
+
+This evidence record applies to Procurement operations at Aster Vale Cloud, a fictional B2B SaaS company.
+
+## High-risk vendor inventory
+
+Northbank Sync and Meridian Signal are high-risk production vendors. The expected assessment artifacts are vendor-assessment-northbank and vendor-assessment-meridian.
+
+## Registry ownership
+
+The Vendor Risk Office maintains the list of approved production vendors and the date of each assessment.

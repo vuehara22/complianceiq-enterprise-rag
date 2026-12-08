@@ -1,0 +1,13 @@
+# Synthetic Offboarding Checklist
+
+## Purpose and scope
+
+This evidence record applies to People operations at Aster Vale Cloud, a fictional B2B SaaS company.
+
+## Checklist entries
+
+The technician recorded account suspension and laptop return for synthetic case AV-104. The independent reviewer signature remains blank.
+
+## Record status
+
+Approval is pending, and token revocation verification was not recorded.

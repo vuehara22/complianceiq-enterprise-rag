@@ -1,0 +1,47 @@
+name: Verify
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      BACKEND_URL: http://127.0.0.1:8000
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            backend/requirements.txt
+            backend/requirements-embeddings.txt
+            backend/requirements-workflow.txt
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: pip install -r backend/requirements.txt -r backend/requirements-embeddings.txt -r backend/requirements-workflow.txt
+      - run: ruff check backend fixtures/build_corpus.py
+      - run: python -m pytest
+        working-directory: backend
+      - run: docker compose config --quiet
+      - run: npm ci
+        working-directory: frontend
+      - run: npm run lint && npm run typecheck && npm run build
+        working-directory: frontend
+      - run: npx playwright install --with-deps chromium
+        working-directory: frontend
+      - run: |
+          python -m uvicorn --app-dir backend app.main:app --host 127.0.0.1 --port 8000 &
+          api=$!
+          trap 'kill "$api"' EXIT
+          curl --retry 20 --retry-all-errors --retry-delay 1 --fail "$BACKEND_URL/health"
+          npm --prefix frontend test

@@ -1,0 +1,163 @@
+{
+  "id": "ASTER-VALE-INTERNAL",
+  "name": "Aster Vale Cloud Internal Control Framework",
+  "synthetic": true,
+  "controls": [
+    {
+      "id": "CTL-SEC-01",
+      "domain": "Information security",
+      "title": "Security program governance",
+      "objective": "Maintain an approved information security policy.",
+      "description": "Security Governance maintains an approved policy within its review window.",
+      "required_evidence_types": ["security-policy"],
+      "owner": "Security Governance",
+      "review_frequency": "Annual",
+      "severity": "medium"
+    },
+    {
+      "id": "CTL-SEC-02",
+      "domain": "Information security",
+      "title": "Security monitoring operations",
+      "objective": "Demonstrate review of production security alerts.",
+      "description": "The control owner retains signed monitoring review records demonstrating responses to alerts.",
+      "required_evidence_types": ["security-monitoring-review"],
+      "owner": null,
+      "review_frequency": "Quarterly",
+      "severity": "high"
+    },
+    {
+      "id": "CTL-IAM-01",
+      "domain": "Access management",
+      "title": "Privileged access governance",
+      "objective": "Limit and periodically review production administrator access.",
+      "description": "Maintain an active access policy and approved evidence of the current production access review.",
+      "required_evidence_types": ["access-policy", "access-review"],
+      "owner": "Identity Operations",
+      "review_frequency": "Quarterly",
+      "severity": "high"
+    },
+    {
+      "id": "CTL-PEO-01",
+      "domain": "Access management",
+      "title": "Employee access revocation",
+      "objective": "Verify access revocation during employee separation.",
+      "description": "Maintain the current offboarding procedure and an approved offboarding checklist.",
+      "required_evidence_types": ["offboarding-procedure", "offboarding-checklist"],
+      "owner": "People Operations",
+      "review_frequency": "Quarterly",
+      "severity": "high"
+    },
+    {
+      "id": "CTL-DAT-01",
+      "domain": "Data protection",
+      "title": "Customer record disposal",
+      "objective": "Demonstrate authorized disposal of customer production records.",
+      "description": "Use an approved retention policy and retain a signed customer record deletion receipt.",
+      "required_evidence_types": ["retention-policy", "deletion-receipt"],
+      "owner": "Privacy Operations",
+      "review_frequency": "Quarterly",
+      "severity": "high"
+    },
+    {
+      "id": "CTL-ENC-01",
+      "domain": "Data protection",
+      "title": "Production encryption governance",
+      "objective": "Define encryption and verify production key rotation.",
+      "description": "Maintain approved encryption requirements and a current key rotation reconciliation.",
+      "required_evidence_types": ["encryption-policy", "key-rotation-record"],
+      "owner": "Security Engineering",
+      "review_frequency": "Quarterly",
+      "severity": "high"
+    },
+    {
+      "id": "CTL-VND-01",
+      "domain": "Vendor management",
+      "title": "High-risk vendor assessment",
+      "objective": "Retain approved security assessments for the two listed high-risk vendors.",
+      "description": "The synthetic scope is Northbank Sync and Meridian Signal. Collect the onboarding procedure, register, and approval records for both vendors.",
+      "required_evidence_types": ["vendor-procedure", "vendor-register", "vendor-assessment-northbank", "vendor-assessment-meridian"],
+      "owner": "Vendor Risk Office",
+      "review_frequency": "Annual",
+      "severity": "high"
+    },
+    {
+      "id": "CTL-IR-01",
+      "domain": "Incident response",
+      "title": "Incident readiness and escalation",
+      "objective": "Keep incident response procedures current and demonstrate rehearsal.",
+      "description": "Maintain a current incident response policy and an approved tabletop exercise record.",
+      "required_evidence_types": ["incident-policy", "incident-tabletop"],
+      "owner": "Incident Response",
+      "review_frequency": "Annual",
+      "severity": "high"
+    },
+    {
+      "id": "CTL-BCP-01",
+      "domain": "Business continuity",
+      "title": "Continuity planning and exercises",
+      "objective": "Validate recovery responsibilities and continuity procedures.",
+      "description": "Maintain a current continuity plan, a disaster recovery runbook, and a signed exercise record.",
+      "required_evidence_types": ["continuity-plan", "recovery-runbook", "continuity-exercise"],
+      "owner": "Service Operations",
+      "review_frequency": "Annual",
+      "severity": "medium"
+    },
+    {
+      "id": "CTL-CHG-01",
+      "domain": "Change management",
+      "title": "Production release approval",
+      "objective": "Demonstrate production deployment approval and rollback readiness.",
+      "description": "Provide the change management policy and an approved representative release ticket.",
+      "required_evidence_types": ["change-policy", "approved-release-ticket"],
+      "owner": "Release Management",
+      "review_frequency": "Quarterly",
+      "severity": "medium"
+    },
+    {
+      "id": "CTL-TRN-01",
+      "domain": "Security awareness",
+      "title": "Workforce security education",
+      "objective": "Document completion of required security awareness training.",
+      "description": "Maintain the training policy and a signed completion roster for the evidence period.",
+      "required_evidence_types": ["training-policy", "training-roster"],
+      "owner": "Security Education",
+      "review_frequency": "Annual",
+      "severity": "medium"
+    },
+    {
+      "id": "CTL-AST-01",
+      "domain": "Asset management",
+      "title": "Asset inventory reconciliation",
+      "objective": "Verify that inventory ownership records remain current.",
+      "description": "Provide the inventory policy and a current approved asset reconciliation record.",
+      "required_evidence_types": ["asset-policy", "asset-inventory"],
+      "owner": "IT Operations",
+      "review_frequency": "Quarterly",
+      "severity": "medium"
+    },
+    {
+      "id": "CTL-BKP-01",
+      "domain": "Backup and recovery",
+      "title": "Backup restoration validation",
+      "objective": "Demonstrate backups can be restored and validated.",
+      "description": "Provide the active backup policy, successful backup job log, and approved restoration-test record.",
+      "required_evidence_types": ["backup-policy", "backup-job-log", "backup-restoration-test"],
+      "owner": "Reliability Engineering",
+      "review_frequency": "Quarterly",
+      "severity": "high"
+    },
+    {
+      "id": "CTL-AST-02",
+      "domain": "Asset management",
+      "title": "Physical data center inventory",
+      "objective": "Reconcile company-operated production data center hardware.",
+      "description": "The fictional company operates exclusively on managed cloud infrastructure.",
+      "required_evidence_types": ["physical-inventory"],
+      "owner": "IT Operations",
+      "review_frequency": "Annual",
+      "severity": "low",
+      "applicable": false,
+      "exclusion_reason": "The synthetic scope excludes company-operated production data centers."
+    }
+  ]
+}

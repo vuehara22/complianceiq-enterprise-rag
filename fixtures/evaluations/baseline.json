@@ -1,0 +1,143 @@
+{
+  "dataset": "Aster Vale Cloud synthetic knowledge and control benchmark v1",
+  "case_count": 52,
+  "executed_at": "2026-12-08T20:10:29.984407+00:00",
+  "configuration": {
+    "modes": [
+      "lexical",
+      "semantic",
+      "hybrid"
+    ],
+    "semantic_available": true,
+    "model": "sentence-transformers/all-MiniLM-L6-v2@1110a243",
+    "dimension": 384,
+    "index_version": "minilm-l6-v2-1110a243-onnx-q8-avx2-mean-l2-256-v1",
+    "default_mode": "hybrid",
+    "reranking": "deterministic relevance reranking",
+    "limitation": null,
+    "top_k": 5,
+    "behavior_mode": "hybrid"
+  },
+  "modes": [
+    {
+      "mode": "lexical",
+      "rerank": false,
+      "ranked_case_count": 45,
+      "recall_at_k": 0.9926,
+      "precision_at_k": 0.2267,
+      "mrr": 0.963,
+      "ndcg_at_k": 0.9685,
+      "latency_p50_ms": 3.67,
+      "latency_p95_ms": 4.46
+    },
+    {
+      "mode": "semantic",
+      "rerank": false,
+      "ranked_case_count": 45,
+      "recall_at_k": 0.9889,
+      "precision_at_k": 0.2267,
+      "mrr": 0.9889,
+      "ndcg_at_k": 0.9832,
+      "latency_p50_ms": 6.63,
+      "latency_p95_ms": 14.3
+    },
+    {
+      "mode": "hybrid",
+      "rerank": false,
+      "ranked_case_count": 45,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2311,
+      "mrr": 0.9889,
+      "ndcg_at_k": 0.9918,
+      "latency_p50_ms": 3.95,
+      "latency_p95_ms": 5.04
+    },
+    {
+      "mode": "hybrid",
+      "rerank": true,
+      "ranked_case_count": 45,
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.2311,
+      "mrr": 0.9889,
+      "ndcg_at_k": 0.99,
+      "latency_p50_ms": 3.99,
+      "latency_p95_ms": 5.54
+    }
+  ],
+  "chunking": [
+    {
+      "strategy": "fixed",
+      "chunk_count": 45,
+      "mode": "lexical",
+      "rerank": false,
+      "ranked_case_count": 45,
+      "recall_at_k": 0.9926,
+      "precision_at_k": 0.2267,
+      "mrr": 0.9778,
+      "ndcg_at_k": 0.9727,
+      "latency_p50_ms": 3.73,
+      "latency_p95_ms": 28.82
+    },
+    {
+      "strategy": "paragraph",
+      "chunk_count": 45,
+      "mode": "lexical",
+      "rerank": false,
+      "ranked_case_count": 45,
+      "recall_at_k": 0.9926,
+      "precision_at_k": 0.2267,
+      "mrr": 0.9778,
+      "ndcg_at_k": 0.9727,
+      "latency_p50_ms": 3.54,
+      "latency_p95_ms": 5.32
+    },
+    {
+      "strategy": "heading",
+      "chunk_count": 103,
+      "mode": "lexical",
+      "rerank": false,
+      "ranked_case_count": 45,
+      "recall_at_k": 0.9926,
+      "precision_at_k": 0.2267,
+      "mrr": 0.963,
+      "ndcg_at_k": 0.9685,
+      "latency_p50_ms": 3.62,
+      "latency_p95_ms": 5.4
+    }
+  ],
+  "behavior": {
+    "citation_validity": 1,
+    "citations_checked": 54,
+    "invalid_citation_rejection": 1,
+    "invalid_citation_cases": 2,
+    "abstention_accuracy": 1,
+    "abstention_cases": 12,
+    "unauthorized_disclosure_rate": 0,
+    "authorization_cases": 2,
+    "injection_pass_rate": 1,
+    "injection_cases": 2,
+    "structured_output_validity": 1,
+    "exact_evidence_support": 1,
+    "cross_document_evidence_coverage": 1,
+    "cross_document_cases": 5
+  },
+  "compliance": {
+    "finding_precision": 1.0,
+    "finding_recall": 1.0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "false_positive_labels": [],
+    "false_negative_labels": [],
+    "control_accuracy": 1,
+    "control_cases": 14,
+    "conflict_pair_precision": 1.0,
+    "conflict_pair_recall": 1.0
+  },
+  "limitations": [
+    "Synthetic labels measure this fixture corpus and do not establish production accuracy.",
+    "Citation integrity and verbatim support do not measure semantic entailment.",
+    "Latency includes search execution and depends on index cache and host workload.",
+    "Behavior results reflect deterministic evidence retrieval without an LLM."
+  ],
+  "recorded_baseline": true
+}

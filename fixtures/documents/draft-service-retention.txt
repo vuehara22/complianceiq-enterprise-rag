@@ -1,0 +1,9 @@
+# Proposed Service Telemetry Retention Policy
+
+## Purpose and scope
+
+This policy applies to Engineering operations at Aster Vale Cloud, a fictional B2B SaaS company.
+
+## Draft retention proposal
+
+Store development telemetry for 45 days. This draft requires approval before any team relies on it in production.

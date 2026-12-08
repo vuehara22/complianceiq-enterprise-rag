@@ -1,0 +1,13 @@
+# Legacy Asset Inventory Reconciliation
+
+## Purpose and scope
+
+This evidence record applies to Operations operations at Aster Vale Cloud, a fictional B2B SaaS company.
+
+## Reconciliation snapshot
+
+The fictional asset inventory snapshot documents the Q4 2024 reconciliation and was approved by IT Operations.
+
+## Validity
+
+The snapshot's approved evidence window ended in June 2025.

@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [4 0 R 6 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 449 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+55 750 Td
+(Northbank Sync Security Assessment) Tj
+T*
+() Tj
+T*
+(# Purpose and scope) Tj
+T*
+(This evidence record applies to Procurement operations at Aster Vale Cloud, a fictional B2B) Tj
+T*
+(SaaS company.) Tj
+T*
+() Tj
+T*
+(# Vendor review result) Tj
+T*
+(Northbank Sync completed the synthetic security assessment. The Chief Information Security) Tj
+T*
+(Officer and the Head of Procurement both signed the review.) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 257 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+55 750 Td
+(Northbank Sync Security Assessment) Tj
+T*
+() Tj
+T*
+(# Review scope) Tj
+T*
+(The review covered single sign-on, incident notification, and evidence retention. Next) Tj
+T*
+(review is scheduled for December 2027.) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000000817 00000 n 
+0000000943 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1251
+%%EOF

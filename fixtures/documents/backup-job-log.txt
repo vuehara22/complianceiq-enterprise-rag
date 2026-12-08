@@ -1,0 +1,13 @@
+# Production Backup Job Evidence
+
+## Purpose and scope
+
+This evidence record applies to Engineering operations at Aster Vale Cloud, a fictional B2B SaaS company.
+
+## Job completion
+
+The synthetic production database backup jobs completed at 00:00, 06:00, 12:00, and 18:00 UTC.
+
+## Evidence scope
+
+This log records backup completion. The recovery engineering team tracks restore validation separately.

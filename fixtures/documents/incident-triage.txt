@@ -1,0 +1,13 @@
+# Incident Triage Procedure
+
+## Purpose and scope
+
+This procedure applies to Security operations at Aster Vale Cloud, a fictional B2B SaaS company.
+
+## Intake and classification
+
+The on-call responder captures impact, security indicators, affected services, and detection time. The Incident Commander validates severity and declares the incident.
+
+## Recordkeeping
+
+The incident log captures timeline, decisions, and approved external communications.
